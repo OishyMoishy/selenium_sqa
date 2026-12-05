@@ -1,0 +1,15 @@
+{
+  "name": "practice_selenium",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "this is my first selenium automation practice project. And it is developing by js",
+  "license": "ISC",
+  "author": "Oishy",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.54.0"
+  }
+}
